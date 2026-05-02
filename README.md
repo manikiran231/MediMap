@@ -80,14 +80,5 @@ npm run dev
 
 ## 🌐 GitHub Repository Links
 
-Frontend: https://github.com/Mr-Abdullah-Shaik/MediMap_frontend
-Backend: https://github.com/Mr-Abdullah-Shaik/MediMap_backend
-
----
-
-## ⚠️ Notes
-
-* node_modules folder is not included to reduce size
-* Install dependencies using npm install
-* Ollama must be running for chatbot functionality
-
+Frontend: https://github.com/manikiran993/frontend
+Backend: https://github.com/manikiran993/backend
